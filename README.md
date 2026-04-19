@@ -69,8 +69,16 @@ pip install -r requirements.txt
 
 ## Run
 
+Default run:
+
 ```bash
 python main.py
+```
+
+Custom input, output directory, and city label:
+
+```bash
+python main.py --input data/public_feedback_sample.csv --output-dir outputs --city-name "Indore Smart City"
 ```
 
 ## Output
