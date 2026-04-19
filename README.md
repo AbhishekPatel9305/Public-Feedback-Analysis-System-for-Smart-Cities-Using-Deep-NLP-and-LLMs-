@@ -2,6 +2,10 @@
 
 This project analyzes citizen feedback collected by smart-city platforms such as mobile apps, helplines, web portals, and social channels. It combines practical NLP techniques with an LLM-ready reporting layer to help municipal teams understand public sentiment, detect urgent issues, and prioritize action.
 
+## About
+
+The system is built as a practical civic-tech analytics workflow for turning raw, unstructured citizen feedback into structured, decision-ready outputs. It is suitable for academic presentation, portfolio use, and early smart-city analytics prototyping.
+
 ## Problem Statement
 
 City administrations receive large volumes of unstructured feedback:
