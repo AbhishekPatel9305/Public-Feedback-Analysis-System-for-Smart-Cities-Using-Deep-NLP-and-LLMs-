@@ -1,5 +1,6 @@
 # Smart City Public Feedback Analysis System
 
+[![CI](https://github.com/AbhishekPatel9305/Public-Feedback-Analysis-System-for-Smart-Cities-Using-Deep-NLP-and-LLMs-/actions/workflows/ci.yml/badge.svg)](https://github.com/AbhishekPatel9305/Public-Feedback-Analysis-System-for-Smart-Cities-Using-Deep-NLP-and-LLMs-/actions/workflows/ci.yml)
 [![Live App](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://public-feedback-analysis-system-for-smart-co74qyjmthl4hehefmzc.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5%2B-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
