@@ -1,144 +1,81 @@
-# Public Feedback Analysis System for Smart Cities Using Deep NLP and LLMs
+# Smart City Public Feedback Analysis System
 
-This project analyzes citizen feedback collected by smart-city platforms such as mobile apps, helplines, web portals, and social channels. It combines practical NLP techniques with an LLM-ready reporting layer to help municipal teams understand public sentiment, detect urgent issues, and prioritize action.
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5%2B-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-16A34A)](LICENSE)
 
-## About
+A practical civic-tech NLP & LLM platform that turns unstructured citizen complaints and suggestions in **English, Hinglish, and Hindi (Devanagari)** into **department-routed SLA priorities**, **ward hotspot analytics**, **recurring duplicate clusters**, and **executive municipal briefings**.
 
-The system is built as a practical civic-tech analytics workflow for turning raw, unstructured citizen feedback into structured, decision-ready outputs. It is suitable for academic presentation, portfolio use, and early smart-city analytics prototyping.
+---
 
-## Problem Statement
+## Key capabilities
 
-City administrations receive large volumes of unstructured feedback:
+- **Smart City Command Center (`app.py`):** Interactive KPI strip, ward/category/sentiment/language filters, category & sentiment ECharts, 30-day daily trend chart, ward hotspot ranking, department workload table, and near-duplicate complaint cluster alerts.
+- **Single-complaint live triage:** Paste any complaint (English, Hinglish, or Hindi) to get instant category + confidence, routed municipal department, SLA priority (`P1 · Critical` 4–12h to `P4 · Routine` 7d), negation-aware sentiment score, urgency (1–5), and exact matched explanation signals.
+- **Bulk CSV moderation & export:** Upload any grievance CSV (`feedback_text` required; `feedback_id`, `date`, `ward`, `source` optional), filter by SLA tier or duplicates, and download `analyzed_feedback.csv`.
+- **Executive Report & LLM Layer:**
+  - Instant **offline Markdown executive report** (`city_report.md`) with zero API keys.
+  - Copyable **LLM-ready prompt** (`llm_prompt.txt`).
+  - Optional **Live LLM Briefing (BYOK)** supporting **Google Gemini** (`gemini-2.5-flash`) or **OpenAI** (`gpt-4o-mini`) via direct REST APIs (keys stay strictly in memory).
+- **CLI Pipeline (`main.py`):** Scriptable batch processing for automated municipal workflows.
 
-- complaints about roads, drainage, garbage, water, and electricity
-- suggestions for traffic, public safety, and civic services
-- multilingual or informal messages with spelling variations
-- repeated complaints from specific wards or neighborhoods
+## Key NLP engineering fixes
 
-Manual review is slow and inconsistent. This system turns raw text into structured insights.
+1. **Negation-aware sentiment scoring:** Fixes naive bag-of-words errors (e.g., *"Children cannot play safely"* is now accurately scored **Negative** instead of counting `"safely"` as positive).
+2. **Multilingual civic support:** Preserves Devanagari Unicode (`\u0900-\u097F`) and adds weighted English, Hinglish (`paani`, `kachra`, `bijli`, `sadak`, `shikayat`), and Hindi (`पानी`, `कचरा`, `बिजली`, `सड़क`, `शिकायत`) lexicons.
+3. **Eliminated false-positive category collisions:** Removed standalone `"street"` from `Electricity` so drainage complaints (*"overflowing onto the street"*) route cleanly to `Sanitation` while `"street light"` routes to `Electricity`.
+4. **Duplicate complaint clustering:** Uses TF-IDF cosine similarity (`>= 0.48`) within categories to flag recurring incidents so teams can consolidate field dispatches.
 
-## Project Goals
-
-- clean and normalize public feedback text
-- classify feedback into smart-city service categories
-- detect sentiment and urgency
-- discover recurring topics using topic modeling
-- generate ward-wise and category-wise summaries
-- produce an LLM-ready briefing for decision-makers
-
-## Project Structure
-
-```text
-.
-|-- data/
-|   `-- public_feedback_sample.csv
-|-- outputs/
-|-- src/
-|   |-- __init__.py
-|   |-- analyze.py
-|   |-- llm_layer.py
-|   `-- preprocess.py
-|-- notebooks/
-|-- main.py
-|-- requirements.txt
-`-- README.md
-```
-
-## Features
-
-- Text preprocessing for noisy civic feedback
-- Rule-based category detection for smart-city departments
-- Lexicon-based sentiment analysis baseline
-- Urgency scoring for crisis-like complaints
-- Topic extraction using TF-IDF + NMF
-- Automated markdown report generation
-- Optional LLM prompt creation for advanced executive summaries
-
-## Sample Categories
-
-- `Sanitation`
-- `Roads`
-- `Water Supply`
-- `Electricity`
-- `Traffic`
-- `Public Safety`
-- `Governance`
-- `Parks & Public Spaces`
-
-## Installation
+## Quick start
 
 ```bash
 pip install -r requirements.txt
-```
 
-## Run
+# 1. Launch the interactive Command Center
+streamlit run app.py
 
-Default run:
-
-```bash
-python main.py
-```
-
-Custom input, output directory, and city label:
-
-```bash
+# 2. Run the CLI batch pipeline
 python main.py --input data/public_feedback_sample.csv --output-dir outputs --city-name "Indore Smart City"
+
+# 3. Run the automated test suite
+pytest -v
 ```
 
-## Output
+## Sample dataset
 
-Running the pipeline creates:
+`data/public_feedback_sample.csv` contains **160 synthetic civic feedback entries** across **8 wards**, **5 intake channels** (`Mobile App`, `Web Portal`, `Helpline`, `Social Media`, `WhatsApp Bot`), **30 days**, and **3 languages** (`English`, `Hinglish`, `Hindi`) — including intentional ward hotspots and near-duplicate clusters for demonstration.
 
-- `outputs/analyzed_feedback.csv`
-- `outputs/city_report.md`
-- `outputs/llm_prompt.txt`
+## Repository structure
 
-## Methodology
+```text
+.
+├── app.py                           # Streamlit Command Center (4 views)
+├── .streamlit/config.toml           # Dual light/dark civic-tech theme
+├── data/
+│   └── public_feedback_sample.csv   # 160-row multilingual synthetic dataset
+├── src/
+│   ├── __init__.py
+│   ├── preprocess.py                # EN + Hinglish + Devanagari cleaner & language detector
+│   ├── analyze.py                   # Sentiment, category, SLA routing, NMF & duplicate clusters
+│   └── llm_layer.py                 # Offline report, LLM prompt & optional Gemini/OpenAI calls
+├── tests/
+│   └── test_pipeline.py             # Automated pytest suite + Streamlit AppTest
+├── main.py                          # CLI batch pipeline
+├── .gitignore
+├── LICENSE                          # MIT License
+└── requirements.txt
+```
 
-### 1. Preprocessing
+## Department & SLA routing rules
 
-- lowercase conversion
-- punctuation and URL cleanup
-- whitespace normalization
-- stopword filtering
+| Priority | Urgency Score | Target SLA | Example Triggers |
+| --- | :---: | --- | --- |
+| `P1 · Critical` | `5 / 5` | `4–12 hours` | Sewage overflow emergency, live wire, open manhole, fire/gas leak |
+| `P2 · High` | `4 / 5` | `24 hours` | Contaminated water, faulty signal at hospital, harassment |
+| `P3 · Medium` | `3 / 5` | `72 hours` | Street lights out, recurring garbage/potholes |
+| `P4 · Routine` | `1–2 / 5` | `7 days` | General suggestions, park upkeep, positive feedback |
 
-### 2. NLP Analysis
+## License
 
-- category inference through civic keyword dictionaries
-- sentiment scoring through positive and negative lexicons
-- urgency estimation using high-severity complaint signals
-- topic extraction using NMF on TF-IDF vectors
-
-### 3. LLM Layer
-
-The project includes an LLM-ready prompt builder that converts the analyzed data into a concise instruction block for a large language model. This is useful for:
-
-- executive summaries
-- ward-level alerts
-- action recommendations
-- trend explanation for city command centers
-
-## Example Use Cases
-
-- Smart city command center dashboards
-- Municipal grievance analysis
-- Ward-level escalation monitoring
-- Citizen satisfaction studies
-- Urban policy research projects
-
-## Future Improvements
-
-- multilingual support for Hindi and regional languages
-- transformer-based civic intent classification
-- live dashboard with Streamlit or Flask
-- integration with GIS and ward maps
-- anomaly detection for sudden complaint spikes
-- fine-tuned LLM summarization on civic datasets
-
-## Suggested Presentation Title
-
-**Public Feedback Analysis System for Smart Cities Using Deep NLP and LLMs**
-
-## Suggested Research Abstract
-
-This project presents an intelligent public feedback analysis system for smart cities using Natural Language Processing and Large Language Model oriented summarization. The system processes unstructured citizen feedback gathered from digital grievance platforms and social participation channels. It performs text cleaning, sentiment detection, service-category classification, urgency scoring, and topic discovery to identify major civic issues across city wards. The processed outputs are converted into decision-ready summaries that can support municipal authorities in prioritizing action, improving service delivery, and strengthening citizen engagement. The architecture is designed as a practical baseline for future integration with transformer models, multilingual pipelines, and real-time smart-city dashboards.
+MIT License — see [LICENSE](LICENSE).

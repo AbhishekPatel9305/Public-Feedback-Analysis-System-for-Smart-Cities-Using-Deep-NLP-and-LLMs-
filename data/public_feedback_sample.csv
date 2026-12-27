@@ -1,21 +1,161 @@
-feedback_id,ward,source,feedback_text
-1,Ward 1,Mobile App,"Garbage has not been collected for three days near the market area. The smell is unbearable."
-2,Ward 3,Web Portal,"Street lights are not working on MG Road and the area feels unsafe at night."
-3,Ward 2,Helpline,"Water supply is very low every morning and residents are struggling to fill tanks."
-4,Ward 5,Mobile App,"Huge potholes on the main road are causing traffic jams and accidents."
-5,Ward 4,Social Media,"The public park is dirty and benches are broken. Children cannot play safely."
-6,Ward 1,Web Portal,"Please improve bus timing information at the smart bus stop dashboard."
-7,Ward 6,Helpline,"Drainage is blocked and dirty water is overflowing onto the street after rain."
-8,Ward 3,Mobile App,"Power cuts are frequent in our locality and it is affecting students."
-9,Ward 2,Web Portal,"Traffic signal near City Hospital is faulty and vehicles are moving dangerously."
-10,Ward 5,Social Media,"Appreciate the new waste segregation campaign. The area looks much cleaner now."
-11,Ward 4,Mobile App,"There is a serious water leakage from the pipeline near the school."
-12,Ward 6,Web Portal,"Too many stray dogs near the bus stand. People are scared in the evening."
-13,Ward 1,Helpline,"Road repair work is incomplete and dust pollution is increasing every day."
-14,Ward 2,Mobile App,"Online grievance portal is slow and complaint status is never updated."
-15,Ward 3,Social Media,"Need more CCTV cameras near the metro exit for women safety."
-16,Ward 5,Web Portal,"Street sweeping has improved a lot this month. Good job by the sanitation team."
-17,Ward 4,Mobile App,"Sewage overflow behind our apartments is an emergency and needs immediate action."
-18,Ward 6,Helpline,"The smart parking display is inaccurate and drivers are getting confused."
-19,Ward 2,Web Portal,"The road divider plants are dry and the green space is poorly maintained."
-20,Ward 3,Mobile App,"Loud construction activity at night is disturbing residents and no officer responds."
+feedback_id,date,ward,source,feedback_text
+1,2026-12-07,Ward 1,Mobile App,Garbage has not been collected for three days near the market area. The smell is unbearable.
+2,2026-12-24,Ward 3,Web Portal,Street lights are not working on MG Road and the area feels unsafe at night.
+3,2026-12-27,Ward 2,Helpline,Water supply is very low every morning and residents are struggling to fill tanks.
+4,2026-12-04,Ward 5,Mobile App,Huge potholes on the main road are causing traffic jams and accidents.
+5,2026-12-19,Ward 4,Social Media,The public park is dirty and benches are broken. Children cannot play safely.
+6,2026-12-20,Ward 1,Web Portal,Please improve bus timing information at the smart bus stop dashboard.
+7,2026-12-20,Ward 6,Helpline,Drainage is blocked and dirty water is overflowing onto the street after rain.
+8,2026-12-23,Ward 3,Mobile App,Power cuts are frequent in our locality and it is affecting students.
+9,2026-12-04,Ward 2,Web Portal,Traffic signal near City Hospital is faulty and vehicles are moving dangerously.
+10,2026-12-24,Ward 5,Social Media,Appreciate the new waste segregation campaign. The area looks much cleaner now.
+11,2026-12-06,Ward 4,Mobile App,There is a serious water leakage from the pipeline near the school.
+12,2026-12-04,Ward 6,Web Portal,Too many stray dogs near the bus stand. People are scared in the evening.
+13,2026-11-29,Ward 1,Helpline,Road repair work is incomplete and dust pollution is increasing every day.
+14,2026-12-10,Ward 2,Mobile App,Online grievance portal is slow and complaint status is never updated.
+15,2026-12-25,Ward 3,Social Media,Need more CCTV cameras near the metro exit for women safety.
+16,2026-12-09,Ward 5,Web Portal,Street sweeping has improved a lot this month. Good job by the sanitation team.
+17,2026-12-14,Ward 4,Mobile App,Sewage overflow behind our apartments is an emergency and needs immediate action.
+18,2026-12-26,Ward 6,Helpline,The smart parking display is inaccurate and drivers are getting confused.
+19,2026-12-27,Ward 2,Web Portal,The road divider plants are dry and the green space is poorly maintained.
+20,2026-12-25,Ward 3,Mobile App,Loud construction activity at night is disturbing residents and no officer responds.
+21,2026-12-27,Ward 2,Web Portal,Drinking water supply timing is irregular and very low pressure on upper floors.
+22,2026-12-09,Ward 5,Mobile App,Road divider plants are completely dry and the green space needs regular watering.
+23,2026-12-17,Ward 1,Helpline,"Garbage has not been collected from the colony bin for four days, unbearable smell near the school."
+24,2026-12-15,Ward 4,Mobile App,Drinking water supply timing is irregular and very low pressure on upper floors please look into this urgently.
+25,2026-12-26,Ward 7,Mobile App,Smart bus stop arrival display is stuck and bus timing info is inaccurate.
+26,2026-12-15,Ward 4,WhatsApp Bot,Jogging track in the community garden is cracked and poorly lit at dusk please look into this urgently.
+27,2026-11-30,Ward 8,Helpline,Low voltage issue damaged household appliances in our lane last night.
+28,2026-12-06,Ward 8,Mobile App,"Tap water is muddy and contaminated this week, causing health risk for children."
+29,2026-11-30,Ward 3,Social Media,Low voltage issue damaged household appliances in our lane last night please look into this urgently.
+30,2026-12-16,Ward 7,Helpline,Raat ko bijli cut bahut ho rahi hai aur street light bhi band padi hai please look into this urgently.
+31,2026-12-05,Ward 2,Helpline,Missing zebra crossing near the busy school junction makes crossing unsafe.
+32,2026-12-10,Ward 6,Helpline,Appreciated the morning street sweeping drive; the main colony looks much cleaner today.
+33,2026-11-28,Ward 5,Web Portal,Smooth resurfacing completed on Ring Road last week. Good work by the PWD team.
+34,2026-12-01,Ward 4,Helpline,Park ke jhoole toote hue hain aur bagiche me bahut gandagi phaili hai.
+35,2026-12-02,Ward 1,Social Media,"Ward me kachra aur gandagi bahut badh gayi hai, kripya jaldi safai karwayein."
+36,2026-12-09,Ward 3,Mobile App,"Street lights not working near the metro exit for a whole week, very dark at night."
+37,2026-12-15,Ward 2,Helpline,Traffic signal at City Hospital junction is faulty and vehicles move dangerously.
+38,2026-12-20,Ward 2,Mobile App,Online grievance portal is slow and my complaint status is never updated for weeks.
+39,2026-12-14,Ward 5,Social Media,Jogging track in the community garden is cracked and poorly lit at dusk.
+40,2026-12-23,Ward 6,Mobile App,Increasing theft and snatching incidents near the park gate; need police patrol.
+41,2026-12-23,Ward 1,Social Media,"नाली जाम होने से पानी सड़क पर भर रहा है, तुरंत सफाई की जरूरत है।"
+42,2026-12-15,Ward 8,Mobile App,Fire hazard from exposed cables and dumped debris behind the commercial complex.
+43,2026-11-30,Ward 3,WhatsApp Bot,Previous complaint was closed without resolving the actual drainage issue.
+44,2026-12-03,Ward 7,WhatsApp Bot,Broken road near the railway crossing has severe waterlogging after light rain.
+45,2026-12-22,Ward 2,Mobile App,"Hospital chowk par traffic jaam roz lag raha hai, signal kaam nahi kar raha."
+46,2026-12-11,Ward 8,Social Media,Frequent power cuts every evening are disrupting students preparing for exams.
+47,2026-12-21,Ward 8,Web Portal,New LED street lights installed on Station Road are bright and working well. Thanks!
+48,2026-11-28,Ward 7,WhatsApp Bot,Smooth resurfacing completed on Ring Road last week. Good work by the PWD team.
+49,2026-12-27,Ward 6,Mobile App,"Garbage has not been collected from the colony bin for four days, unbearable smell near the school please look into this urgently."
+50,2026-12-20,Ward 6,Mobile App,Heavy congestion at the railway flyover due to encroachment by parked autos.
+51,2026-12-01,Ward 1,Social Media,Waste segregation van is prompt and staff are helpful this week. Great improvement.
+52,2026-12-12,Ward 4,Mobile App,Jogging track in the community garden is cracked and poorly lit at dusk.
+53,2026-12-08,Ward 5,Web Portal,"सड़क पर बहुत बड़े गड्ढे हैं, रोज हादसे का खतरा रहता है।"
+54,2026-12-05,Ward 8,Social Media,Drinking water supply timing is irregular and very low pressure on upper floors please look into this urgently.
+55,2026-12-07,Ward 7,WhatsApp Bot,रात में बिजली कटौती बहुत बढ़ गई है और स्ट्रीट लाइट भी खराब है।
+56,2026-12-20,Ward 7,Mobile App,शिकायत पोर्टल बहुत धीमा है और कई दिन से कोई अधिकारी जवाब नहीं दे रहा है।
+57,2026-12-09,Ward 6,Web Portal,Sewage overflow near Block B apartments is an emergency and needs immediate cleaning.
+58,2026-12-20,Ward 6,Helpline,Appreciated the morning street sweeping drive; the main colony looks much cleaner today.
+59,2026-12-20,Ward 4,Mobile App,"Naali jam ho gayi hai aur ganda paani sadak par beh raha hai, safai nahi ho rahi."
+60,2026-12-04,Ward 2,Web Portal,Property tax certificate application delayed for over 20 days with no response.
+61,2026-12-02,Ward 8,Web Portal,Really appreciate the clean park renovation and new trees planted in Ward 5!
+62,2026-12-06,Ward 3,Mobile App,"Night me park ke paas bilkul suraksha nahi hai, CCTV aur patrol lagwayein."
+63,2026-12-04,Ward 6,Web Portal,Fire hazard from exposed cables and dumped debris behind the commercial complex please look into this urgently.
+64,2026-12-17,Ward 1,Web Portal,Huge pothole on the main highway turn is causing accidents for two-wheelers.
+65,2026-12-10,Ward 1,Mobile App,Road repair left gravel and heavy dust pollution outside the primary hospital.
+66,2026-12-20,Ward 3,Mobile App,Fire hazard from exposed cables and dumped debris behind the commercial complex.
+67,2026-11-30,Ward 4,Social Media,Appreciated the morning street sweeping drive; the main colony looks much cleaner today.
+68,2026-12-01,Ward 6,WhatsApp Bot,Broken dustbin near bus stand is overflowing with plastic waste every evening please look into this urgently.
+69,2026-12-12,Ward 1,Mobile App,"नाली जाम होने से पानी सड़क पर भर रहा है, तुरंत सफाई की जरूरत है।"
+70,2026-12-27,Ward 3,Mobile App,Increasing theft and snatching incidents near the park gate; need police patrol.
+71,2026-12-05,Ward 7,Mobile App,Frequent power cuts every evening are disrupting students preparing for exams.
+72,2026-12-23,Ward 8,Helpline,Park ke jhoole toote hue hain aur bagiche me bahut gandagi phaili hai please look into this urgently.
+73,2026-12-10,Ward 2,Helpline,Drinking water supply timing is irregular and very low pressure on upper floors please look into this urgently.
+74,2026-12-12,Ward 2,Mobile App,Traffic signal at City Hospital junction is faulty and vehicles move dangerously.
+75,2026-12-11,Ward 4,Mobile App,The public park benches are broken and children cannot play safely on the swings please look into this urgently.
+76,2026-12-06,Ward 2,Helpline,Serious pipeline leakage near the school gate is wasting thousands of litres of drinking water.
+77,2026-12-09,Ward 3,WhatsApp Bot,Increasing theft and snatching incidents near the park gate; need police patrol.
+78,2026-12-06,Ward 6,Mobile App,Illegal waste dumping behind the vegetable market is making the whole street dirty.
+79,2026-12-21,Ward 3,WhatsApp Bot,शिकायत पोर्टल बहुत धीमा है और कई दिन से कोई अधिकारी जवाब नहीं दे रहा है।
+80,2026-12-23,Ward 2,Mobile App,Traffic signal at City Hospital junction is faulty and vehicles move dangerously.
+81,2026-12-03,Ward 7,Mobile App,New LED street lights installed on Station Road are bright and working well. Thanks!
+82,2026-12-09,Ward 4,Helpline,Open drainage overflowing onto the lane after rain and mosquitoes are spreading fast.
+83,2026-12-19,Ward 6,Mobile App,Appreciated the morning street sweeping drive; the main colony looks much cleaner today.
+84,2026-12-16,Ward 2,WhatsApp Bot,Smart bus stop arrival display is stuck and bus timing info is inaccurate.
+85,2026-12-08,Ward 8,Helpline,Evening police patrol has improved safety around the market. Appreciate the effort.
+86,2026-12-10,Ward 4,Helpline,The public park benches are broken and children cannot play safely on the swings.
+87,2026-11-29,Ward 1,Mobile App,Road repair left gravel and heavy dust pollution outside the primary hospital please look into this urgently.
+88,2026-12-08,Ward 4,Mobile App,Public toilet near the park gate is dirty with broken doors and no water please look into this urgently.
+89,2026-11-30,Ward 2,Helpline,"Hospital chowk par traffic jaam roz lag raha hai, signal kaam nahi kar raha."
+90,2026-11-30,Ward 3,WhatsApp Bot,Property tax certificate application delayed for over 20 days with no response please look into this urgently.
+91,2026-12-17,Ward 6,Mobile App,Fire hazard from exposed cables and dumped debris behind the commercial complex.
+92,2026-12-10,Ward 3,Social Media,Frequent power cuts every evening are disrupting students preparing for exams.
+93,2026-11-29,Ward 4,Mobile App,Park ke jhoole toote hue hain aur bagiche me bahut gandagi phaili hai.
+94,2026-12-16,Ward 7,Mobile App,Rasta bahut kharab hai aur baarish ke baad gaddhe me paani bhar jata hai.
+95,2026-12-18,Ward 5,Mobile App,Uneven road and missing speed breaker near the school gate is unsafe for children.
+96,2026-12-20,Ward 4,Mobile App,Illegal waste dumping behind the vegetable market is making the whole street dirty.
+97,2026-12-14,Ward 7,WhatsApp Bot,Missing zebra crossing near the busy school junction makes crossing unsafe.
+98,2026-12-02,Ward 1,Social Media,Rasta bahut kharab hai aur baarish ke baad gaddhe me paani bhar jata hai.
+99,2026-11-28,Ward 3,Mobile App,"Night me park ke paas bilkul suraksha nahi hai, CCTV aur patrol lagwayein."
+100,2026-12-02,Ward 8,Social Media,"Night me park ke paas bilkul suraksha nahi hai, CCTV aur patrol lagwayein."
+101,2026-11-30,Ward 7,Mobile App,Smooth resurfacing completed on Ring Road last week. Good work by the PWD team.
+102,2026-11-28,Ward 2,Mobile App,Helpline staff did not respond and no officer followed up on our pending case.
+103,2026-12-06,Ward 3,Mobile App,रात में बिजली कटौती बहुत बढ़ गई है और स्ट्रीट लाइट भी खराब है।
+104,2026-12-03,Ward 6,Social Media,Wrong side driving and rash driving near the college road is risking pedestrian safety.
+105,2026-12-01,Ward 7,Helpline,Complaint tracking dashboard is confusing and helpline keeps disconnecting.
+106,2026-12-19,Ward 1,WhatsApp Bot,"Market area kachra uthane wali gaadi 3 din se nahi aayi hai, bahut badbu hai please look into this urgently."
+107,2026-12-14,Ward 3,Mobile App,Frequent power cuts every evening are disrupting students preparing for exams.
+108,2026-12-11,Ward 6,Helpline,Traffic signal at City Hospital junction is faulty and vehicles move dangerously please look into this urgently.
+109,2026-12-05,Ward 4,Mobile App,Really appreciate the clean park renovation and new trees planted in Ward 5!
+110,2026-12-25,Ward 2,Web Portal,शिकायत पोर्टल बहुत धीमा है और कई दिन से कोई अधिकारी जवाब नहीं दे रहा है।
+111,2026-11-30,Ward 7,Mobile App,Wrong side driving and rash driving near the college road is risking pedestrian safety please look into this urgently.
+112,2026-12-14,Ward 8,Mobile App,New LED street lights installed on Station Road are bright and working well. Thanks!
+113,2026-12-14,Ward 8,Mobile App,Low voltage issue damaged household appliances in our lane last night.
+114,2026-12-22,Ward 7,Social Media,अस्पताल चौराहे पर सिग्नल खराब है और लंबा ट्रैफिक जाम लग जाता है।
+115,2026-12-27,Ward 7,Web Portal,New LED street lights installed on Station Road are bright and working well. Thanks!
+116,2026-12-08,Ward 4,Social Media,"Pipeline leakage ki wajah se tanki nahi bhar pa rahi hai, kripya jaldi fix karein."
+117,2026-12-21,Ward 7,Web Portal,Previous complaint was closed without resolving the actual drainage issue.
+118,2026-12-11,Ward 7,Mobile App,"सड़क पर बहुत बड़े गड्ढे हैं, रोज हादसे का खतरा रहता है।"
+119,2026-12-03,Ward 2,Social Media,Wrong side driving and rash driving near the college road is risking pedestrian safety.
+120,2026-12-23,Ward 3,Social Media,रात में बिजली कटौती बहुत बढ़ गई है और स्ट्रीट लाइट भी खराब है।
+121,2026-12-03,Ward 7,Helpline,Street lights are not working along MG Road and the dark road feels unsafe at night please look into this urgently.
+122,2026-12-05,Ward 8,Helpline,Stray cattle sitting on the main road curve caused two minor accidents this week.
+123,2026-12-07,Ward 7,Mobile App,Staff demanded a bribe to speed up a routine trade license renewal. Serious corruption!
+124,2026-12-02,Ward 5,Mobile App,Road repair left gravel and heavy dust pollution outside the primary hospital.
+125,2026-12-20,Ward 7,Mobile App,शिकायत पोर्टल बहुत धीमा है और कई दिन से कोई अधिकारी जवाब नहीं दे रहा है।
+126,2026-12-13,Ward 5,Mobile App,Open manhole on the footpath near the market is extremely dangerous for elderly residents.
+127,2026-12-03,Ward 8,Mobile App,Park ke jhoole toote hue hain aur bagiche me bahut gandagi phaili hai.
+128,2026-12-10,Ward 7,Social Media,Online grievance portal update is faster now and my issue was resolved in 48 hours.
+129,2026-12-13,Ward 7,Social Media,Smooth resurfacing completed on Ring Road last week. Good work by the PWD team.
+130,2026-12-03,Ward 8,Mobile App,Street lights are not working along MG Road and the dark road feels unsafe at night.
+131,2026-12-05,Ward 4,Web Portal,"हमारे इलाके में दो दिन से पीने का पानी नहीं आ रहा है, बहुत परेशानी है।"
+132,2026-12-10,Ward 7,Mobile App,"Street lights not working near the metro exit for a whole week, very dark at night please look into this urgently."
+133,2026-12-23,Ward 1,Web Portal,Rasta bahut kharab hai aur baarish ke baad gaddhe me paani bhar jata hai.
+134,2026-12-10,Ward 4,Web Portal,बाजार के पास तीन दिन से कचरा नहीं उठाया गया है और बहुत बदबू आ रही है।
+135,2026-12-15,Ward 1,Social Media,"Ward me kachra aur gandagi bahut badh gayi hai, kripya jaldi safai karwayein."
+136,2026-11-29,Ward 8,Mobile App,Beautiful new playground equipment and green space maintenance. Great job team!
+137,2026-12-16,Ward 6,Mobile App,अस्पताल चौराहे पर सिग्नल खराब है और लंबा ट्रैफिक जाम लग जाता है।
+138,2026-12-04,Ward 6,Web Portal,Need CCTV cameras near the metro exit and dark lanes for women safety at night.
+139,2026-12-14,Ward 4,Mobile App,Muddy water coming from municipal tap near Sector C park since Monday.
+140,2026-12-02,Ward 6,Helpline,Need CCTV cameras near the metro exit and dark lanes for women safety at night.
+141,2026-12-08,Ward 5,WhatsApp Bot,"सड़क पर बहुत बड़े गड्ढे हैं, रोज हादसे का खतरा रहता है।"
+142,2026-12-27,Ward 8,Helpline,Stray dogs near the bus stand are chasing commuters and children feel scared please look into this urgently.
+143,2026-12-22,Ward 3,Social Media,Fire hazard from exposed cables and dumped debris behind the commercial complex please look into this urgently.
+144,2026-12-17,Ward 6,Mobile App,अस्पताल चौराहे पर सिग्नल खराब है और लंबा ट्रैफिक जाम लग जाता है।
+145,2026-12-01,Ward 6,Social Media,अस्पताल चौराहे पर सिग्नल खराब है और लंबा ट्रैफिक जाम लग जाता है।
+146,2026-12-10,Ward 4,Mobile App,Waste segregation van is prompt and staff are helpful this week. Great improvement.
+147,2026-12-03,Ward 2,Helpline,Smart bus stop arrival display is stuck and bus timing info is inaccurate.
+148,2026-12-21,Ward 1,WhatsApp Bot,Illegal waste dumping behind the vegetable market is making the whole street dirty.
+149,2026-12-06,Ward 1,Mobile App,Rasta bahut kharab hai aur baarish ke baad gaddhe me paani bhar jata hai please look into this urgently.
+150,2026-12-03,Ward 4,Helpline,Drinking water supply timing is irregular and very low pressure on upper floors.
+151,2026-12-24,Ward 1,WhatsApp Bot,Broken road near the railway crossing has severe waterlogging after light rain.
+152,2026-12-15,Ward 8,Helpline,रात में बिजली कटौती बहुत बढ़ गई है और स्ट्रीट लाइट भी खराब है।
+153,2026-12-01,Ward 2,Helpline,"Subah se paani nahi aa raha hai, nal me bilkul pressure nahi hai."
+154,2026-11-30,Ward 7,Social Media,Road repair left gravel and heavy dust pollution outside the primary hospital.
+155,2026-12-16,Ward 7,Social Media,Open manhole on the footpath near the market is extremely dangerous for elderly residents.
+156,2026-12-17,Ward 2,Web Portal,New traffic signal timing near Central Square has made commute much smoother.
+157,2026-12-16,Ward 6,Mobile App,Stray cattle sitting on the main road curve caused two minor accidents this week.
+158,2026-12-04,Ward 2,Web Portal,Online grievance portal is slow and my complaint status is never updated for weeks.
+159,2026-12-10,Ward 8,Social Media,"Street lights not working near the metro exit for a whole week, very dark at night."
+160,2026-12-09,Ward 7,Social Media,Previous complaint was closed without resolving the actual drainage issue.
